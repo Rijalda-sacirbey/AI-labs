@@ -1,0 +1,21 @@
+{
+  "version": "2.0.0",
+  "tasks": [
+    {
+      "label": "build-and-run-lab2",
+      "type": "shell",
+      "command": "cmd",
+      "args": [
+        "/c",
+        "g++ lab2.cpp -o lab2.exe && lab2.exe"
+      ],
+      "group": {
+        "kind": "build",
+        "isDefault": true
+      },
+      "problemMatcher": [
+        "$gcc"
+      ]
+    }
+  ]
+}
